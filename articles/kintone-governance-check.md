@@ -3,7 +3,8 @@ title: "kintoneの全アプリを「読み取り専用」で巡回して健康�
 emoji: "🩺"
 type: "tech"
 topics: ["kintone", "typescript", "nodejs", "sqlite", "ガバナンス"]
-published: false
+published: true
+published_at: 2026-12-04 08:00
 ---
 
 kintoneを何年も使っていると、アプリがどんどん増えていきます。
