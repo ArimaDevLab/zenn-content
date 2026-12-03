@@ -320,3 +320,13 @@ await kintone.api(kintone.api.url("/k/v1/record", true), "PUT", {
 - 黒塗りは**画素に直接**。PDFも画像だけで組み立てる
 
 パシャコピーには、スクロールしながら撮った複数のスクショの重なりを削って1本の文章や縦長の1枚にまとめる機能もあります。こちらはまた別の記事で書く予定です。
+
+## 試してみる
+
+パシャコピーは無料で、登録もいりません。サンプルの画像3枚で試せます。
+
+https://arimadevlab.github.io/pasha-copy/
+
+紹介ページはこちらです。
+
+https://arima-dev-lab.vercel.app/works/pasha-copy

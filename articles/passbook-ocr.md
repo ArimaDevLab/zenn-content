@@ -3,7 +3,8 @@ title: "通帳の画像をCSVにする：Tesseract.jsの誤読を「残高の検
 emoji: "📒"
 type: "tech"
 topics: ["javascript", "ocr", "tesseractjs", "powershell", "会計"]
-published: false
+published: true
+published_at: 2026-12-09 08:00
 ---
 
 会計事務所では、顧問先の通帳のコピーを見ながら、日付・摘要・金額・残高を会計ソフトに手で打ち込む作業がまだまだあります。
