@@ -3,7 +3,7 @@ title: "kintoneの自動採番を、同時に保存しても重複しないよ�
 emoji: "🔢"
 type: "tech"
 topics: ["kintone", "javascript", "typescript", "採番", "排他制御"]
-published: false
+published: true
 ---
 
 kintone で見積番号や請求番号を付けたいとき、標準の「レコード番号」はアプリ全体の通し番号なので、`INV-202612-0001` のような書式や、月ごとの振り直しができません。
