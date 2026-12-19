@@ -162,3 +162,4 @@ https://arima-dev-lab.vercel.app/works/address-cleaner
 ---
 
 住所の正規化に「アドレス・ベース・レジストリ」（デジタル庁）を加工して使用しています。郵便番号データ：日本郵便株式会社
+
